@@ -13,8 +13,9 @@ body{
 }
 
 .kartu{
-    margin: 35px;
-    padding: 35px;
+    background-color: lightcoral;
+    margin: 2rem;
+    padding: 2rem;
     border: solid 1px;
 }
 

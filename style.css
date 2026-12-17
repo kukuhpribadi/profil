@@ -39,11 +39,14 @@ nav {
 }
 
 nav a {
+  text-transform: capitalize;
   text-decoration: none;
 }
 
 a {
-  color: var(--teks);
+  color: var(--aksen);
+  text-decoration: none;
+  font-weight: 600;
 }
 
 .tentang-isi {
@@ -69,18 +72,22 @@ a {
   border: 1px solid var(--teks);
 }
 
-ul {
+.daftar-keahlian {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
   list-style: none;
 }
 
-ul li {
+.daftar-keahlian li {
   min-width: 75px;
   text-align: center;
   padding: 5px;
   background-color: var(--aksen);
   color: var(--bg);
   border-radius: 5px;
+}
+
+footer {
+  color: var(--teks-redup);
 }

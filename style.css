@@ -29,8 +29,7 @@ body {
 
 header {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
 }
 
 nav {
@@ -52,8 +51,8 @@ a {
 
 .tentang-isi {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 35px;
 }
 
 .foto-profil {
@@ -96,4 +95,19 @@ a {
 
 footer {
   color: var(--teks-redup);
+}
+
+/* layar 40rem (640px) ke atas */
+@media (min-width: 40rem) {
+  header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .tentang-isi {
+    flex-direction: row;
+    align-items: center;
+    gap: 35px;
+  }
 }

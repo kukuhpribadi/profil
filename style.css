@@ -6,6 +6,12 @@
   --aksen: #38bdf8;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   font-family:
     system-ui,
@@ -93,6 +99,43 @@ a {
   gap: 35px;
 }
 
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--bg-kartu);
+  color: var(--teks);
+  font: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: 1px solid var(--aksen);
+  outline-offset: 2px;
+}
+
+form button {
+  margin-top: 10px;
+  background-color: var(--teks);
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font: inherit;
+}
+
+form button:hover {
+  cursor: pointer;
+  background-color: var(--aksen);
+}
+
 footer {
   color: var(--teks-redup);
 }
@@ -109,5 +152,9 @@ footer {
     flex-direction: row;
     align-items: center;
     gap: 35px;
+  }
+
+  form {
+    max-width: 30rem;
   }
 }
